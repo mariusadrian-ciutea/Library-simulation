@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📚 Library Simulation
+# Library Simulation
 
 **A console-based library management system written in pure Java.**<br>
 Two user roles · file-based persistence · defensive data loading · statistical reports
@@ -24,11 +24,11 @@ Two user roles · file-based persistence · defensive data loading · statistica
 
 <br>
 
-## 📌 At a glance
+## At a glance
 
 <div align="center">
 
-| 🧱 Classes | 📦 Packages | 📝 Lines of code | ⚠️ Custom exceptions | 📊 Report types | 📖 Sample data |
+| Classes | Packages | Lines of code | Custom exceptions | Report types | Sample data |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **18** | **5** | **2,100+** | **4** | **4** | **72 books · 14 categories** |
 
@@ -36,11 +36,11 @@ Two user roles · file-based persistence · defensive data loading · statistica
 
 <br>
 
-## ✨ Features
+## Features
 
 The app starts with a login screen and adapts the menu to the role you pick.
 
-| 📖 Everyone | 🙋 Reader | 🗂️ Librarian |
+| Everyone | Reader | Librarian |
 |---|---|---|
 | Browse the whole catalogue, grouped by category | Borrow a book (asks for author and year if two titles match) | See every loan made on a given date |
 | Filter by **author** or **category** | View your own borrowed books | Generate **4 types of reports** saved to disk |
@@ -51,7 +51,7 @@ Every session ends with an automatic save: users, books and loans are written ba
 
 <br>
 
-## 🏗️ How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -73,7 +73,7 @@ flowchart LR
 
 <br>
 
-## 🧩 Class design
+## Class design
 
 ```mermaid
 classDiagram
@@ -127,7 +127,7 @@ classDiagram
 
 <br>
 
-## 💾 Data & persistence
+## Data & persistence
 
 The data lives in collections chosen for fast lookups:
 
@@ -168,20 +168,20 @@ try {
 
 <br>
 
-## ⚠️ Custom exceptions
+## Custom exceptions
 
 | Exception | Kind | Thrown when |
 |---|---|---|
-| `OptiuneInvalida` | ✅ checked | A menu choice is outside the valid options |
-| `CatInexistenta` | ✅ checked | The requested category does not exist |
-| `DateInvalide` | ⚡ unchecked | A required field is empty, a date is not `YYYY-MM-DD`, or a file line is corrupt |
-| `AnInvalid` | ⚡ unchecked | A publication year is negative or in the future |
+| `OptiuneInvalida` | Checked | A menu choice is outside the valid options |
+| `CatInexistenta` | Checked | The requested category does not exist |
+| `DateInvalide` | Unchecked | A required field is empty, a date is not `YYYY-MM-DD`, or a file line is corrupt |
+| `AnInvalid` | Unchecked | A publication year is negative or in the future |
 
 Invalid input never crashes the app: each error prints a clear message and the question is asked again.
 
 <br>
 
-## 📊 Reports
+## Reports
 
 The librarian can generate four reports. Each one is **appended with a timestamp** to its own file in `src/rapoarte/`, so earlier reports are kept.
 
@@ -193,7 +193,7 @@ The librarian can generate four reports. Each one is **appended with a timestamp
 | 4 | Loans over a date range | `Raport Imprumuturi pe Interval.txt` |
 
 <details>
-<summary><b>📄 Sample output: author report</b></summary>
+<summary><b>Sample output: author report</b></summary>
 
 ```text
 Generat la: 2026-12-12T18:03:45
@@ -211,7 +211,7 @@ Am găsit 3 lucrări scrise de Frank Herbert din această categorie.
 </details>
 
 <details>
-<summary><b>📄 Sample output: loans on a date</b></summary>
+<summary><b>Sample output: loans on a date</b></summary>
 
 ```text
 ÎMPRUMUTURILE EFECTUATE LA DATA: 2026-11-04
@@ -227,7 +227,7 @@ Cu alte cuvinte, a restituit 0.0% din totalul de cărți împrumutate.
 
 <br>
 
-## 🚀 Getting started
+## Getting started
 
 **Requirements:** JDK 21 (the project's language level). There are no external libraries.
 
@@ -257,7 +257,7 @@ Then choose **1** to log in as a reader or **2** to log in as a librarian.
 
 <br>
 
-## 📁 Project structure
+## Project structure
 
 ```text
 Biblioteca_ciutea/
@@ -290,14 +290,14 @@ Biblioteca_ciutea/
 
 <br>
 
-## 📖 Documentation
+## Documentation
 
 - **API docs:** every class and public method is documented with JavaDoc. Open [`JavaDoc/index.html`](JavaDoc/index.html) in a browser.
 - **Project documentation (Romanian):** [`src/Documentație - aplicație pentru gestiunea unei biblioteci.docx`](src/)
 
 <br>
 
-## 🎓 Context
+## Context
 
 Built as a project for the object-oriented programming course in the **Master's in E-Business** at the Bucharest University of Economic Studies (ASE).
 
@@ -305,7 +305,7 @@ Built as a project for the object-oriented programming course in the **Master's 
 
 <div align="center">
 
-### 👤 Author
+### Author
 
 **Marius Adrian Ciutea**
 
