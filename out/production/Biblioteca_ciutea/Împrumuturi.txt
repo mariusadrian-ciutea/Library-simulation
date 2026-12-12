@@ -1,8 +1,0 @@
-Jolene##Ghidul de supravietuire printre zombi!#!Max Brooks!#!2003##2026-11-05T12:51:22.711771900##true##null
-Jolene##Cum sa-ti construiesti un buncar cu buget redus!#!Ion Supravietuitorul!#!2021##2026-11-05T12:51:43.394161800##true##null
-A##Dune!#!Frank Herbert!#!1965##2026-10-28T14:26:14.726608500##false##2026-10-28T14:26:23.189029300
-Bibi##Ferma animalelor!#!George Orwell!#!1945##2026-11-04T20:52:53.074403300##true##null
-Bibi##Idiotul!#!Feodor Dostoievski!#!1869##2026-11-04T20:53:45.529440900##false##2026-11-05T21:11:56.970169200
-Bibi##Jurnalul unui geniu!#!Salvador Dali!#!1964##2026-11-05T21:20:44.797433##false##2026-11-05T21:20:55.059400400
-Coco##Să ucizi o pasăre cântătoare!#!Harper Lee!#!1960##2026-11-04T23:16:12.726642200##true##null
-Coco##1984!#!George Orwell!#!1949##2026-11-04T23:16:36.060234300##true##null
