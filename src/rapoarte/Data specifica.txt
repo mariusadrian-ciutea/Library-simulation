@@ -1,0 +1,42 @@
+Generat la: 2026-11-05T14:25:05.987461400
+ÎMPRUMUTURILE EFECTUATE LA DATA: 2026-11-04
+În această dată, utilizatorii au împrumutat cărți după cum urmează:
+Bibi a  împrumutat 2 cărți:
+        [Ferma animalelor] - Încă nu a fost înapoiată
+        [Idiotul] - Încă nu a fost înapoiată
+Bibi a restituit 0 din totalul de cărți împrumutate. 
+Cu alte cuvinte, a restituit 0.0% din totalul de cărți împrumutate. 
+
+Coco a  împrumutat 2 cărți:
+        [Să ucizi o pasăre cântătoare] - Încă nu a fost înapoiată
+        [1984] - Încă nu a fost înapoiată
+Coco a restituit 0 din totalul de cărți împrumutate. 
+Cu alte cuvinte, a restituit 0.0% din totalul de cărți împrumutate. 
+
+În total, în această dată au fost înregistrate 4 împrumuturi.
+_________________________________________________________________________________________________________________________________
+
+
+
+Generat la: 2026-11-05T14:25:32.323264400
+ÎMPRUMUTURILE EFECTUATE LA DATA: 2026-11-05
+În această dată, utilizatorii au împrumutat cărți după cum urmează:
+Jolene a  împrumutat 2 cărți:
+        [Ghidul de supravietuire printre zombi] - Încă nu a fost înapoiată
+        [Cum sa-ti construiesti un buncar cu buget redus] - Încă nu a fost înapoiată
+Jolene a restituit 0 din totalul de cărți împrumutate. 
+Cu alte cuvinte, a restituit 0.0% din totalul de cărți împrumutate. 
+
+În total, în această dată au fost înregistrate 2 împrumuturi.
+_________________________________________________________________________________________________________________________________
+
+
+
+Generat la: 2026-11-05T14:25:47.797818500
+ÎMPRUMUTURILE EFECTUATE LA DATA: 2026-11-01
+În această dată, utilizatorii au împrumutat cărți după cum urmează:
+În total, în această dată au fost înregistrate 0 împrumuturi.
+_________________________________________________________________________________________________________________________________
+
+
+
